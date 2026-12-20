@@ -4,7 +4,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/one-box-u/openclaw-daily-hot-news)](https://github.com/one-box-u/openclaw-daily-hot-news/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/one-box-u/openclaw-daily-hot-news)](https://github.com/one-box-u/openclaw-daily-hot-news/network)
-[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 ---
 
@@ -352,7 +352,7 @@ daily-hot-news/
 
 ## 📄 许可证
 
-MIT License
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 ## 🤝 致谢
 
